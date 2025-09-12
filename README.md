@@ -55,6 +55,13 @@ This visualization clearly indicates that English is the preferred language by t
 The graph depicts a significant increase in audience engangment during June and December, i.e. during summer and winter breaks for most educational instituions. This indicates that Netflix specifically targets these periods.
 
 ---
+## A Simple Dashboard View
+
+<p align="center">
+  <img src="images/Dashboard.png" width="600"/>
+</p>
+
+---
 
 ## ⚙️ Installation & Usage
 To run this project locally:
