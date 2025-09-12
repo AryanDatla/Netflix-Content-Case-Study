@@ -22,7 +22,7 @@ This project showcases my ability to work with real-world datasets, extract insi
 
 ## 🛠️ Tech Stack
 - **Python** (Pandas, NumPy)
-- **Visualization:** Plotly if used
+- **Visualization:** Plotly
 - **Environment:** Jupyter Notebook
 
 ---
