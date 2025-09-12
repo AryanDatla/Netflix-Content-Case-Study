@@ -40,14 +40,8 @@ Here are some of the findings from the analysis:
 Here are a few sample plots (exported from the notebook):
 
 <p align="center">
-  <img src="images/release_day_distribution.png" alt="Release Day Distribution" width="500"/>
+  <img src="images/total_viewrship_hours_by_content.png" alt="Release Day Distribution" width="500"/>
 </p>
-
-<p align="center">
-  <img src="images/viewing_hours_by_genre.png" alt="Viewing Hours by Genre" width="500"/>
-</p>
-
-*(You can add more plots inside the `images/` folder and link them here.)*
 
 ---
 
