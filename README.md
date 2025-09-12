@@ -40,7 +40,7 @@ Here are some of the findings from the analysis:
 Here are a few sample plots (exported from the notebook):
 
 <p align="center">
-  <img src="images/total_viewrship_hours_by_content.png" alt="Release Day Distribution" width="500"/>
+  <img src="images/total_viewrship_hours_by_content" alt="Release Day Distribution" width="500"/>
 </p>
 
 ---
