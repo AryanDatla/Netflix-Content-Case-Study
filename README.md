@@ -22,7 +22,7 @@ This project showcases my ability to work with real-world datasets, extract insi
 
 ## 🛠️ Tech Stack
 - **Python** (Pandas, NumPy)
-- **Visualization:** Matplotlib, Seaborn (or Plotly if used)
+- **Visualization:** Plotly if used
 - **Environment:** Jupyter Notebook
 
 ---
@@ -40,8 +40,19 @@ Here are some of the findings from the analysis:
 Here are a few sample plots (exported from the notebook):
 
 <p align="center">
-  <img src="images/total_viewrship_hours_by_content" alt="Release Day Distribution" width="500"/>
+  <img src="images/total_viewership_hours_by_content_type.png" alt="Content Type" width="500"/>
 </p>
+The visualization indiacates that shows dominate the total viership hours on Netflix over movies. This could be indication that Netflix's content strategy leans heavily towards shows.
+
+<p align="center">
+  <img src="images/total_viewership_hours_by_language.png" alt="Language" width="500"/>
+</p>
+This visualization clearly indicates that English is the preferred language by the viewers, followed by Korean.
+
+<p align="center">
+  <img src="images/total_viewership_hours_by_release_month.png" alt="Release Day Distribution" width="500"/>
+</p>
+The graph depicts a significant increase in audience engangment during June and December, i.e. during summer and winter breaks for most educational instituions. This indicates that Netflix specifically targets these periods.
 
 ---
 
@@ -50,11 +61,8 @@ To run this project locally:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/netflix-user-analysis-2023.git
-cd netflix-user-analysis-2023
-
-# Install dependencies
-pip install -r requirements.txt
+git clone https://github.com/AryanDatla/Netflix-Content-Case-Study.git
+cd Netflix-Content-Case-Study
 
 # Open Jupyter Notebook
 jupyter notebook notebooks/study.ipynb
